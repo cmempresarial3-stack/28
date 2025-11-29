@@ -1,0 +1,66 @@
+Estado do projeto antes do erro
+
+O app estava funcionando normalmente antes de você adicionar as 3 novas listas:
+
+Notificações
+
+Lembretes
+
+Quizzes
+
+Todos os arquivos JSON existentes (quiz-devotionals.json, quiz-questions.json) e os arquivos JS/TS do projeto estavam corretos.
+
+O Expo rodava no celular sem mostrar tela vermelha de erro. ✅
+
+2️⃣ O que foi feito antes do erro
+
+Você adicionou 3 novas listas (provavelmente JSON ou arrays dentro de JS/TS):
+
+notifications.json ou algo equivalente
+
+reminders.json
+
+quizzes.json (ou adicionou dados novos dentro de quiz-questions.json)
+
+Essas listas foram adicionadas para notificações, lembretes e quizzes, para funcionalidades novas que o app deveria suportar.
+
+3️⃣ O erro que apareceu
+
+No celular, a tela vermelha do Expo mostrou:
+
+Compiling JS failed: expected at end of array literal '[…]'
+Buffer size … starts with … and has protection mode(s): r--p
+
+
+E o log do terminal mostra que o Metro Bundler iniciou, mas não consegue compilar o JS corretamente para o app rodar no celular.
+
+O que isso significa:
+
+O erro “expected at end of array literal '[…]'” indica que algum array ou objeto no código está com sintaxe incorreta.
+
+Os arquivos que mais causam isso geralmente são:
+
+JSON (quiz-devotionals.json, quiz-questions.json ou os novos arquivos de listas)
+
+Arrays/objetos JS/TS dentro do código
+
+Exemplos comuns de erro:
+
+const arr = [1, 2, 3, ]; // ❌ vírgula extra no final
+const arr = [1, 2, 3 // ❌ colchete faltando
+
+{
+  "title": "Quiz 1",
+  "questions": ["q1", "q2", ] // ❌ vírgula extra
+}
+
+
+Outro detalhe importante: arquivos grandes ou com caracteres inválidos podem causar falha no buffer do Metro (Buffer size … starts with …).
+
+4️⃣ Por que antes funcionava e agora não
+
+Antes, todos os JSON e arrays JS estavam corretos → Metro compila normalmente.
+
+Depois que você adicionou as novas listas → algum arquivo JSON ou array JS/TS foi escrito com erro de sintaxe, quebrando a compilação.
+
+Ou seja, a funcionalidade nova não é o problema, o problema é a sintaxe incorreta em algum arquivo que você criou ou editou.

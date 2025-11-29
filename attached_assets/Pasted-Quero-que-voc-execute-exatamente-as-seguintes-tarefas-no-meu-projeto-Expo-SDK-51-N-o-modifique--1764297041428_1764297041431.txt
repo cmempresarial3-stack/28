@@ -1,0 +1,123 @@
+Quero que você execute exatamente as seguintes tarefas no meu projeto Expo (SDK 51). Não modifique, altere, remova ou afete nenhuma funcionalidade existente. Não quebre nada. Não reverta nada. Apenas ADICIONE e AJUSTE exatamente o que estou pedindo.
+
+=====================================================================
+1) SUBSTITUIR O TEMA AMARELO POR ROXO (COMPLETO)
+=====================================================================
+
+Trocar toda referência ao tema amarelo por roxo.
+A cor roxa oficial é: #6A0DAD
+
+Regras:
+- Não remover outras cores do tema.
+- Apenas substituir o amarelo.
+- Atualizar o tema global, settings.tsx, cores internas do app.
+- Atualizar statusBar, headers, ícones se usarem o amarelo atual.
+- Não alterar nada fora das cores.
+
+=====================================================================
+2) CORRIGIR CORES DO CALENDÁRIO (COMPORTAMENTO CORRETO)
+=====================================================================
+
+Problema atual:
+- Quando o usuário seleciona um dia com evento/leitura/devocional/oração, o fundo fica azul e as bolinhas ficam todas brancas.
+- A categoria "Leitura" usa azul e conflita com o fundo azul.
+
+Correções:
+1. Cada bolinha deve exibir sua cor real MESMO quando um dia está selecionado.
+2. O fundo do dia selecionado deve ser roxo claro, não azul.
+   Cor recomendada: #E7D4F7
+3. A categoria LEITURA deve deixar de usar azul e usar:
+   #9B4DCA (roxo claro)
+4. Não alterar nenhuma outra lógica do calendário.
+5. Alterar apenas estilos (styles e item rendering).
+
+=====================================================================
+3) IMPLEMENTAR SISTEMA DE ALARME REAL (SEM ALTERAR NADA EXISTENTE)
+=====================================================================
+
+Regras absolutas:
+- Não alterar Devocional, Quiz, Lembretes, Notificações inteligentes, Banco de dados, Timers, Contextos, Rotas existentes.
+- Apenas adicionar o sistema de alarme real.
+
+Criar estes arquivos novos:
+- /services/alarm-service.js
+- /services/sound-service.js
+- /screens/AlarmRingingScreen.js
+- /assets/sounds/  (colocar 6 sons de alarme e 5 sons de notificação)
+
+Funcionalidades do novo sistema:
+✔ Tocar som em loop até o usuário parar
+✔ Botão ADIAR (SNOOZE) +5 minutos (reagendar)
+✔ Abrir tela especial em full-screen quando o alarme dispara
+✔ Tocar com tela desligada
+✔ Sons selecionáveis + preview
+✔ Totalmente compatível com Expo Managed Workflow SDK 51
+
+Tecnicamente usar apenas:
+expo-av
+expo-notifications
+expo-task-manager
+expo-background-fetch
+expo-file-system
+
+NÃO usar módulos nativos.
+
+=====================================================================
+4) REMOVER SPLASH DUPLICADA (MANTER APENAS A SPLASH INTERNA)
+=====================================================================
+
+Corrigir o problema onde aparecem 3 splashes:
+1) Tela branca Expo → REMOVER
+2) Tela roxa Android → REMOVER
+3) Splash interna do app → MANTER (única splash desejada)
+
+Alterações obrigatórias:
+1. No app.json:
+   - remover "splash"
+   - remover "android.splash"
+   - remover qualquer "backgroundColor" de splash
+   - NÃO alterar mais nada
+
+2. Remover os arquivos nativos:
+   /android/app/src/main/res/drawable/splashscreen.xml
+   /android/app/src/main/res/drawable-night/splashscreen.xml
+   /android/app/src/main/res/mipmap-anydpi-v26/splash.png
+   /android/app/src/main/res/drawable/splash.png
+
+3. Garantir que o app não chama:
+   SplashScreen.preventAutoHideAsync()
+   SplashScreen.hideAsync()
+
+Depois disso, o app deve abrir direto na splash interna já existente.
+
+=====================================================================
+5) GARANTIA DE ZERO REGRESSÃO
+=====================================================================
+
+O app já funciona perfeitamente. Portanto:
+- Não alterar rotas
+- Não alterar contexto
+- Não alterar banco
+- Não alterar notificações existentes
+- Não remover nenhum arquivo
+- Não renomear nada
+- Não mudar pasta /app
+- Não mudar estrutura do projeto
+
+=====================================================================
+6) ENTREGAS OBRIGATÓRIAS
+=====================================================================
+
+Quando terminar, me entregar:
+
+✔ Lista de todos os arquivos criados  
+✔ Lista de todos os arquivos modificados  
+✔ O conteúdo final de cada arquivo modificado  
+✔ Explicação clara do que foi adicionado  
+
+=====================================================================
+EXECUTAR AGORA
+=====================================================================
+
+Quando estiver pronto, execute tudo exatamente como solicitado.
+Não resuma. Não pule etapas. Faça exatamente o que foi pedido acima.

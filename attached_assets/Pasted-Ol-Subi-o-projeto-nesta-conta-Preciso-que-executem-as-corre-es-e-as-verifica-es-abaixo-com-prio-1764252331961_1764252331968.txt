@@ -1,0 +1,204 @@
+Olá! Subi o projeto nesta conta. Preciso que executem as correções e as verificações abaixo com prioridade. Não removam funcionalidades existentes; apenas corrijam, implementem e documentem conforme pedido.
+
+1) ARQUIVO DE DEVOCIONAIS — verificar e garantir o comportamento diário
+
+No caminho do projeto existe o arquivo:
+
+C:\Users\cmemp\Downloads\novo\data\daily-devotionals.json
+
+
+Esse arquivo contém 150 devocionais.
+
+O que queremos:
+
+Confirmar se o app já lê esse arquivo e exibe um devocional por dia automaticamente.
+
+Garantir que o versículo exibido como “Verso do Dia” seja exatamente o mesmo versículo base do devocional do dia (ou seja: o devocional deve ser baseado no versículo que aparece no Verso do Dia).
+
+Se a lógica atual estiver ausente ou errada, implementar o comportamento abaixo:
+
+Implementação desejada (se necessário):
+
+No primeiro carregamento do dia (ou no primeiro app open do dia), escolher o devocional baseado na data do aparelho.
+
+Mecanismo aceitável: index = (YYYYMMDD numeric) % 150 — ou usar dayOfYear % 150 — desde que determinístico e repetível por dia.
+
+Salvar em AsyncStorage a data já exibida (lastDevotionalDate) e o índice escolhido (lastDevotionalIndex) para garantir que durante o mesmo dia o mesmo devocional apareça mesmo offline.
+
+Ao trocar o dia (data superior à lastDevotionalDate), escolher o próximo devocional conforme regra acima e atualizar lastDevotionalDate + lastDevotionalIndex.
+
+Expor logs (console.debug) ao carregar devocional: data atual, índice escolhido, id/versículo.
+
+Critério de aceitação:
+
+Em 3 dias de teste o devocional muda automaticamente a cada dia (pode simular alterando a data do aparelho ou forçando a função).
+
+O Verso do Dia e o Devocional do dia têm o mesmo versículo (texto e referência).
+
+O app funciona offline depois de já ter carregado o devocional do dia (devocional previamente salvo é exibido).
+
+2) LEVANTAMENTO — “mensagens inteligentes”, quiz e mensagens com nome do usuário
+
+Preciso de um relatório técnico (levantar como está implementado hoje) sobre as funcionalidades de mensagens/notifications inteligentes:
+
+O que vocês devem verificar e documentar:
+
+Existe funcionalidade de “mensagens inteligentes” ou “quiz”?
+
+Se existir: descrevam exatamente onde está no código, quais arquivos, quais rotas/endpoints, e como é a lógica (condições, triggers, frequência).
+
+Se não existir: digam claramente “Não implementado”.
+
+Mensagens personalizadas (usando o nome do usuário):
+
+Verifiquem se as notificações/lembretes usam o userName do UserContext (ou outro storage).
+
+Mostrem exemplos de payloads que são enviados atualmente (ou que seriam enviados).
+
+Indiquem onde o nome do usuário é lido e como é inserido na mensagem (ex.: Olá, João, chegou o momento do seu devocional.).
+
+Agendamento / periodicidade:
+
+Identifiquem se há engine/rotina que dispara mensagens automaticamente (cron interno, agendamento local via Notifications).
+
+Documentem qual a frequência (imediata, diária, semanal, horários configuráveis, delay).
+
+Se houver “quiz”, descrevam quando e como é enviado e se há resposta do usuário.
+
+Recomendações (se faltar)
+
+Se algo estiver faltando para que essas “mensagens inteligentes” funcionem (ex.: persistência de IDs, cancelamento, handler, permissões), listem todos os gaps e façam correção ou plano de ação.
+
+Entrega:
+
+Um arquivo REPORT_MESSAGES.md no repositório (na raiz) documentando tudo acima, com exemplos de código e endpoints/arquivos referenciados.
+
+3) UI: Alterar ícone de câmera em Configurações / perfil
+
+Na tela de Configurações: ao lado do nome da pessoa, no canto direito, atualmente há um ícone de câmera pequeno.
+
+O que quero que vocês façam:
+
+Remover o ícone de câmera localizado no canto direito do header/perfil (o que está ao lado do nome).
+
+Adicionar um ícone pequeno de lápis (editar) SOBRE A BORDA DA IMAGEM DE PERFIL, discreto, no canto inferior direito da foto — o ícone deve ser pequeno e sutil.
+
+Ao clicar no ícone sobre a imagem, abrir opções:
+
+Trocar / Adicionar Foto (abrir ImagePicker ou fluxo atual)
+
+Alterar Nome (abrir modal simples para editar o nome do usuário)
+
+Garantir que o fluxo de alterar nome atualize o UserContext e persista em AsyncStorage (ou storage que vocês já usam).
+
+Garantir que o fluxo de alterar foto continue funcionando como antes (apenas com o ícone no lugar novo).
+
+Critério de aceitação:
+
+Ícone da câmera no canto direito removido.
+
+Ícone lápis minúsculo sobre a borda da foto funcionando.
+
+Alterar nome atualiza imediatamente o texto exibido e persiste.
+
+Alterar foto continua ok.
+
+4) Salvar versos/devocionais → aparecer instantâneo em Anotações
+
+Atualmente, quando salvo um verso ou devocional, ele aparece em Anotações mas demora — às vezes só aparece após fechar e abrir o app.
+
+O que queremos:
+
+Quando o usuário salvar um verso ou um devocional, a listagem em Anotações deve atualizar INSTANTANEAMENTE (sem precisar fechar/reabrir app).
+
+Implementar atualização reativa:
+
+Após salvar, disparar um evento ou atualizar o AsyncStorage e notificar o contexto (ex.: via EventEmitter, Context, useEffect com dependência, ou useFocusEffect + state).
+
+Se estiver usando um contexto global (ex.: NotesContext), chamar o updater imediatamente e garantir que a tela de Anotações escute as mudanças.
+
+Garantir que a persistência (AsyncStorage) é gravada antes da UI tentar ler — evitar condições de corrida.
+
+Critério de aceitação:
+
+Salvar um verso e verificar na aba Anotações → o item aparece instantaneamente sem fechar app.
+
+Salvar um devocional e ver o mesmo comportamento.
+
+5) Tema automático e cores de textos específicos
+
+Na aba Configurações existe o modo automático que deve ser o padrão no primeiro acesso.
+
+O que fazer:
+
+Tema padrão no primeiro acesso: ativar o tema “Automático” por padrão na primeira vez que o app é aberto. Persistir escolha em AsyncStorage themePreference.
+
+Texto preto / branco específico:
+
+Na aba Bíblia o texto “Alterar tradução” deve ser preto no modo padrão.
+
+Na aba Hinário o texto “Fundo para Oração” deve ser preto no modo padrão.
+
+Em modo escuro, esses mesmos textos devem ficar brancos.
+
+Em outros temas (rosa/amarelo etc.) manter o comportamento visual existente, mas garantir contraste e legibilidade.
+
+Testar troca de tema e garantir que a alteração seja instantânea sem travar a UI.
+
+Critério de aceitação:
+
+Na primeira execução do app, themePreference é “auto”/padrão.
+
+Texto “Alterar tradução” e “Fundo para Oração” são pretos no modo padrão, brancos no modo escuro.
+
+6) Feedback container — mover posição
+
+Na tela de Configurações:
+
+Mover o container de Feedback para ficar abaixo das Redes Sociais.
+
+Não alterar conteúdo, apenas a posição visual.
+
+7) Verso do Dia — interação
+
+No cartão Verso do Dia na tela inicial:
+
+Comportamento desejado:
+
+Não precisa ter botão adicional.
+
+Ao clicar no título do versículo (ou no próprio verso), deve abrir uma aba com o conteúdo detalhado do verso (semelhante à que abre o Devocional).
+
+Manter os botões Favoritar e Compartilhar funcionando no card inicial.
+
+Ao clicar em qualquer área (exceto favoritos/compartilhar), abrir a vista detalhada.
+
+Critério de aceitação:
+
+Favorito e compartilhar continuam visíveis e funcionando.
+
+Clicar no verso abre a tela detalhada do verso do dia.
+
+8) Testes e entrega
+
+Para cada item acima, entregue:
+
+Código alterado com commits claros (mensagens: feat: ... / fix: ...).
+
+Um pequeno TEST_PLAN.md na raiz explicando como testar cada item passo-a-passo.
+
+Um REPORT_MESSAGES.md (conforme item 2) detalhando status das mensagens inteligentes e quiz.
+
+Garantir que o app rode no Expo e que as notificações e alarmes sejam testáveis localmente.
+
+9) Critérios de aceitação gerais
+
+Tudo acima implementado sem remover funcionalidades existentes.
+
+App sem erros de LSP / console.
+
+Testado no Expo Go em Android e iOS (se possível).
+
+Salvamentos instantâneos no Notes/Anotações.
+
+Devocional/Verso do Dia sincronizados por data com daily-devotionals.json.

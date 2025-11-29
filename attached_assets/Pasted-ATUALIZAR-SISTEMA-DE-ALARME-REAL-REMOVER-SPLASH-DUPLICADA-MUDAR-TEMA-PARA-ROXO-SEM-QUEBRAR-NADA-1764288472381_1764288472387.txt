@@ -1,0 +1,291 @@
+ATUALIZAR SISTEMA DE ALARME REAL + REMOVER SPLASH DUPLICADA + MUDAR TEMA PARA ROXO (SEM QUEBRAR NADA)
+
+Quero que você adicione novas funcionalidades ao meu app Expo (SDK 51) sem alterar ou remover nada que já funciona. Todas as melhorias devem ser isoladas, seguras, sem regressão e compatíveis com Expo Managed Workflow.
+
+✅ 1. REGRAS IMPORTANTES
+
+❗ NÃO modifique nenhuma funcionalidade existente.
+
+❗ NÃO remova nada que já funciona hoje.
+
+❗ NÃO altere rotas, contextos, banco de dados, notificações, timers, devocional, quiz, nada.
+
+❗ NÃO reescreva o que já existe — Apenas ADICIONE o sistema novo.
+
+❗ NÃO mude versão do SDK, estrutura, imports, arquivos de base.
+
+❗ NÃO quebre nenhuma parte do app.
+
+Somente adicionar o novo sistema de alarme + correção de splash + troca da cor do tema para roxo.
+
+✅ 2. ADICIONAR SISTEMA DE ALARME REAL (DESPERTADOR DE VERDADE)
+
+Quero que você implemente um sistema completo de alarme com:
+
+📌 A – Alarme REAL igual despertador
+
+O alarme deve:
+
+✔️ Tocar som continuamente em loop até o usuário parar
+✔️ Tocar mesmo com a tela desligada
+✔️ Abrir uma tela dedicada de “despertador” quando o alarme dispara
+✔️ Ter botão PARAR
+✔️ Ter botão ADIAR +5 min (snooze)
+✔️ Agendar novo alarme após snooze
+✔️ Ser totalmente compatível com Expo Managed Workflow
+
+Utilizar somente:
+
+expo-av
+
+expo-notifications
+
+expo-task-manager
+
+expo-background-fetch
+
+expo-file-system
+
+📌 B – Sons Selecionáveis para Alarme e Notificações
+
+Adicionar na área de gerenciar alarmes:
+
+✔️ Sons de alarme (exemplos):
+
+Suave
+
+Manhã
+
+Clássico
+
+Digital
+
+Beep rápido
+
+Sirene leve
+
+✔️ Sons de notificação:
+
+Notificação 1
+
+Notificação 2
+
+Notificação 3
+
+Notificação curta
+
+Notificação sino
+
+✔️ Preview:
+Quando clicar no ícone ▶️ o som deve tocar instantaneamente.
+
+✅ 3. ESTRUTURA A SER CRIADA
+
+Por favor adicionar estes arquivos (não alterar existentes):
+
+/services/alarm-service.js
+/services/sound-service.js
+/screens/AlarmRingingScreen.js
+/assets/sounds/ (colocar os arquivos de som)
+
+
+O serviço deve controlar:
+
+criação de alarmes
+
+tocar áudio em loop
+
+parar áudio
+
+snooze
+
+abrir automaticamente a AlarmRingingScreen quando disparar
+
+✅ 4. MANUTENÇÃO: NÃO ALTERAR NADA EXISTENTE
+
+NÃO tocar nestas partes do app:
+
+Devocional diário
+
+Notificações inteligentes
+
+Quiz
+
+Versículos
+
+Lembretes
+
+Bottom tabs
+
+Navegação
+
+Contextos
+
+Banco local
+
+Gerenciador de alarmes atual
+
+Apenas melhorar a parte do toque + tela + sons.
+
+✅ 5. BIBLIOTECAS PERMITIDAS (caso precise instalar)
+expo install expo-av
+expo install expo-notifications
+expo install expo-background-fetch
+expo install expo-task-manager
+
+🟣 EXTRA: Trocar somente a cor do tema para ROXO
+
+Quero que você:
+
+✔️ Troque APENAS a cor amarela do tema atual
+✔️ Substitua por um tom bonito de roxo (#6A0DAD ou similar)
+✔️ Não altere layout, fontes, textos, animações ou estrutura
+✔️ Apenas aplique a mesma cor roxa onde hoje é amarelo
+
+🔥 REMOVER SPLASH DUPLICADA (IMPORTANTE!)
+
+Hoje aparecem 3 splashes:
+1 – tela branca com ícone
+2 – tela roxa com pomba
+3 – splash oficial do app (que quero manter)
+
+Eu quero remover as duas primeiras e manter apenas a splash interna oficial.
+
+📌 A – Remover Splash do Expo
+
+No app.json, remover totalmente:
+
+"splash"
+
+"android.splash"
+
+"backgroundColor" dentro de splash
+
+⚠️ Não alterar mais nada no app.json.
+
+📌 B – Remover splash nativa do Android
+
+Apagar estes arquivos:
+
+/android/app/src/main/res/drawable/splashscreen.xml
+/android/app/src/main/res/drawable-night/splashscreen.xml
+/android/app/src/main/res/mipmap-anydpi-v26/splash.png
+/android/app/src/main/res/drawable/splash.png
+
+📌 C – Remover chamadas de SplashScreen da Expo
+
+Procurar por:
+
+SplashScreen.preventAutoHideAsync()
+SplashScreen.hideAsync()
+
+
+E remover completamente.
+
+📌 D – Splash final deve ser apenas a do app
+
+A splash oficial é a que mostra:
+
+ícone do app
+
+“Verso Diário”
+
+frase “Você não caminha sozinho”
+
+Essa deve ser a única exibida ao abrir o app.
+Não altere essa tela.
+
+🎯 RESULTADO FINAL ESPERADO
+
+Depois que você terminar:
+
+✔️ Alarme REAL tocando sem parar
+✔️ Sons selecionáveis + preview
+✔️ Snooze perfeito
+✔️ Tela despertador abrindo automaticamente
+✔️ Notificações preservadas
+✔️ Nada quebrado
+
+✔️ Splash ajustada — apenas 1 tela
+✔️ Tema trocado para roxo
+✔️ Zero regressão no app
+✔️ Tudo funcionando no Expo SDK 51
+
+✅ ENTREGA FINAL QUE QUERO
+
+Lista de arquivos criados
+
+Lista de arquivos modificados
+
+Explicação clara do que você adicionou
+
+Garantia de que nada existente foi alterado
+
+Código final implementado   .    ADICIONAL: Correção da aba “Comentário / Eventos / Programação”
+
+Quero que você corrija a forma como as cores são exibidas quando o usuário seleciona um dia com um evento.
+
+Atualmente acontece assim:
+
+Cada evento tem uma cor:
+
+Leitura → azul
+
+Devocional → rosa
+
+Oração → verde
+
+Evento → laranja
+
+Mas quando o usuário seleciona o dia, o fundo fica azul e todas as bolinhas dos eventos ficam brancas, perdendo as cores originais.
+
+Quero que você corrija isso:
+
+✅ O que deve acontecer
+
+✔️ Quando um dia é selecionado, a cor do fundo pode continuar azul, mas as bolinhas dos eventos devem manter sua cor original:
+
+Leitura → (mudar para outra cor, porque azul não pode ser igual ao fundo!)
+
+Devocional → rosa
+
+Oração → verde
+
+Evento → laranja
+
+📌 IMPORTANTE:
+A cor da categoria "Leitura" deve ser TROCADAS, pois o azul conflita com o fundo azul do dia selecionado.
+
+Sugestões aceitáveis para Leitura:
+
+Cinza (#B0B0B0 / #8E8E8E)
+
+Vermelho suave (#D9534F)
+
+Roxo claro (#A36FFF)
+
+Qualquer cor que combine com o tema roxo
+
+Você escolha a que fizer mais sentido com o novo design roxo do app.
+
+✅ Regras para esse ajuste
+
+❗ NÃO alterar nenhuma lógica de calendário
+
+❗ NÃO alterar rotas, contextos ou dados
+
+❗ NÃO remover categorias
+
+❗ Não mudar comportamento de seleção
+
+✔️ Apenas corrigir as cores das bolinhas
+
+✔️ E trocar a cor da categoria “Leitura” para uma cor legível e coerente
+
+🎯 Resultado final esperado
+
+✔️ Ao selecionar o dia, o fundo azul permanece
+✔️ Cada bolinha aparece com sua cor original
+✔️ “Leitura” agora tem outra cor (não azul)
+✔️ Interface fica limpa, bonita e coerente
+✔️ Nenhuma funcionalidade é removida ou quebrada

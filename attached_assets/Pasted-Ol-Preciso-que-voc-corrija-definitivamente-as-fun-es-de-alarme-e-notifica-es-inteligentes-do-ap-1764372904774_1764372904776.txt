@@ -1,0 +1,104 @@
+Olá!
+Preciso que você corrija definitivamente as funções de alarme e notificações inteligentes do aplicativo. Já pedi várias vezes, mas nada foi realmente corrigido. Desta vez, por favor, não altere funcionalidades que já estão funcionando e não retroceda nada no projeto — apenas adicione, ajuste e corrija o que está listado abaixo.
+
+🔔 1. Problemas no sistema de alarmes (URGENTE)
+
+O alarme não está funcionando como um alarme real.
+Atualmente, ele só envia uma notificação silenciosa, usando o som padrão do celular.
+Isso não é um alarme.
+
+O que precisa ser corrigido:
+✅ A) Alarme precisa tocar SOM REAL:
+
+Tocar um som contínuo de alarme até o usuário interagir.
+
+O som deve tocar mesmo se:
+
+o app estiver fechado
+
+a tela estiver desligada
+
+o celular estiver travado
+
+✅ B) Botões precisam funcionar:
+
+Parar/Pausar alarme
+
+Soneca (adiar 5 minutos)
+
+✅ C) Alarme da manhã e alarme da noite
+
+Atualmente, estes dois alarmes têm as seguintes falhas graves:
+
+O horário não pode ser realmente selecionado (exibe "1200" sem formatação).
+
+Não abre um seletor de hora (time picker).
+
+Não permite escolher o som.
+
+Ao ativar/desativar, nada acontece.
+
+O que precisa ser feito:
+
+Ativar/desativar deve realmente registrar ou remover o alarme.
+
+Quando ativar:
+
+abrir seletor de horário
+
+permitir escolher o som do alarme
+
+Após configurado, o alarme deve T O C A R normalmente no horário escolhido.
+
+✅ D) Criar alarme manual
+
+Na aba "Criar alarme", deve ser possível criar:
+
+Até 2 novos alarmes personalizados
+
+Com:
+
+hora
+
+som
+
+repetir (opcional)
+
+soneca (fixo 5 min)
+
+🧠 2. Notificações Inteligentes (não estão funcionando)
+
+Usei o app por um dia inteiro e nenhuma notificação apareceu, nem:
+
+Lembretes espirituais
+
+Mensagens devocionais
+
+Notificação das 07:00
+
+Notificação das 17:00
+
+Quiz dia sim / dia não às 11:00
+
+Nada disso está aparecendo.
+
+O que precisa ser corrigido:
+
+Agendamento e disparo REAL dessas notificações nos horários definidos.
+
+Garantir que funcionam mesmo com:
+
+app fechado
+
+tela desligada  e pode remover da aba de comentarios os acrescimo de atividades marcada e sequencia de atividades.
+
+🚨 IMPORTANTE
+
+Não quero mudanças estruturais desnecessárias.
+Não quero funcionalidades removidas.
+Não quero regressão.
+
+Somente corrigir e finalizar o que está listado acima.
+Sem alterar o resto do projeto, e sem criar novos problemas.
+
+Obrigado!

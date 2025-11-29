@@ -1,0 +1,334 @@
+{
+  "emotional_quiz": {
+    "title": "Quiz de Conexão Emocional",
+    "description": "Perguntas enviadas via notificação para entender o estado emocional e espiritual do usuário e direcionar a devocionais/versículos temáticos",
+    "frequency_per_week": 3,
+    "quizzes": [
+      {
+        "id": 1,
+        "question_template": "Oi [name], como você está se sentindo hoje?",
+        "options": [
+          { "label": "Alegre", "theme": "Alegria", "verse_reference": "Salmo 16:11", "verse_text": "Tu me farás ver os caminhos da vida; na tua presença há plenitude de alegria, na tua destra há delícias perpetuamente." },
+          { "label": "Triste", "theme": "Consolo", "verse_reference": "Salmo 34:18", "verse_text": "Perto está o Senhor dos que têm o coração quebrantado, e salva os contritos de espírito." },
+          { "label": "Na luta", "theme": "Força", "verse_reference": "Filipenses 4:13", "verse_text": "Posso todas as coisas naquele que me fortalece." },
+          { "label": "Gratidão", "theme": "Gratidão", "verse_reference": "1 Tessalonicenses 5:18", "verse_text": "Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco." },
+          { "label": "Esperançoso", "theme": "Esperança", "verse_reference": "Jeremias 29:11", "verse_text": "Porque eu sei os pensamentos que tenho a vosso respeito, diz o Senhor; pensamentos de paz, e não de mal, para vos dar o fim que esperais." }
+        ]
+      },
+      {
+        "id": 2,
+        "question_template": "[name], como está sua vida de oração?",
+        "options": [
+          { "label": "Forte", "theme": "Fortalecimento", "verse_reference": "Efésios 6:18", "verse_text": "Orando em todo tempo com toda oração e súplica no Espírito, e vigiando nisto com toda perseverança e súplica por todos os santos." },
+          { "label": "Fraca", "theme": "Inspiração", "verse_reference": "Lucas 18:1", "verse_text": "E contou-lhes também uma parábola sobre o dever de orar sempre e nunca desfalecer." },
+          { "label": "Na média", "theme": "Motivação", "verse_reference": "Colossenses 4:2", "verse_text": "Perseverai em oração, velando nela com ação de graças." }
+        ]
+      },
+      {
+        "id": 3,
+        "question_template": "Como você descreveria seu dia hoje, [name]?",
+        "options": [
+          { "label": "Difícil", "theme": "Força", "verse_reference": "Isaías 41:10", "verse_text": "Não temas, porque eu sou contigo; não te assombres, porque eu sou teu Deus; eu te fortaleço, e te ajudo, e te sustento com a destra da minha justiça." },
+          { "label": "Bom", "theme": "Gratidão", "verse_reference": "Salmo 118:24", "verse_text": "Este é o dia que o Senhor fez; regozijemo-nos e alegremo-nos nele." },
+          { "label": "Normal", "theme": "Paz", "verse_reference": "João 14:27", "verse_text": "Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá. Não se turbe o vosso coração, nem se atemorize." }
+        ]
+      },
+      {
+        "id": 4,
+        "question_template": "Oi [name], como está seu relacionamento com Deus hoje?",
+        "options": [
+          { "label": "Intenso", "theme": "Fé", "verse_reference": "Tiago 4:8", "verse_text": "Chegai-vos a Deus, e ele se chegará a vós." },
+          { "label": "Distante", "theme": "Reaproximação", "verse_reference": "Lucas 15:20", "verse_text": "E, levantando-se, foi para seu pai; e, quando ainda estava longe, viu-o seu pai, e se moveu de íntima compaixão." },
+          { "label": "Regular", "theme": "Constância", "verse_reference": "1 Coríntios 15:58", "verse_text": "Portanto, meus amados irmãos, sede firmes e constantes, sempre abundantes na obra do Senhor." }
+        ]
+      },
+      {
+        "id": 5,
+        "question_template": "Como você está lidando com seus desafios, [name]?",
+        "options": [
+          { "label": "Com fé", "theme": "Confiança", "verse_reference": "Provérbios 3:5-6", "verse_text": "Confia no Senhor de todo o teu coração, e não te estribes no teu próprio entendimento. Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas." },
+          { "label": "Com medo", "theme": "Coragem", "verse_reference": "2 Timóteo 1:7", "verse_text": "Porque Deus não nos deu o espírito de temor, mas de fortaleza, e de amor, e de moderação." },
+          { "label": "Com paciência", "theme": "Resiliência", "verse_reference": "Romanos 12:12", "verse_text": "Alegrai-vos na esperança, sede pacientes na tribulação, perseverai na oração." }
+        ]
+      },
+      {
+        "id": 6,
+        "question_template": "Oi [name], como está sua motivação hoje?",
+        "options": [
+          { "label": "Alta", "theme": "Energia", "verse_reference": "Filipenses 3:14", "verse_text": "Prossigo para o alvo, pelo prêmio da soberana vocação de Deus em Cristo Jesus." },
+          { "label": "Média", "theme": "Equilíbrio", "verse_reference": "Eclesiastes 3:1", "verse_text": "Tudo tem o seu tempo determinado, e há tempo para todo o propósito debaixo do céu." },
+          { "label": "Baixa", "theme": "Força", "verse_reference": "Isaías 40:31", "verse_text": "Mas os que esperam no Senhor renovarão as suas forças; subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão." }
+        ]
+      },
+      {
+        "id": 7,
+        "question_template": "[name], como está sua vida espiritual?",
+        "options": [
+          { "label": "Firme", "theme": "Fé", "verse_reference": "Hebreus 11:1", "verse_text": "Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não veem." },
+          { "label": "Oscilante", "theme": "Confiança", "verse_reference": "Salmo 46:1", "verse_text": "Deus é o nosso refúgio e fortaleza, socorro bem presente na angústia." },
+          { "label": "Precisa melhorar", "theme": "Renovação", "verse_reference": "Romanos 12:2", "verse_text": "E não vos conformeis com este mundo, mas transformai-vos pela renovação do vosso entendimento." }
+        ]
+      },
+      {
+        "id": 8,
+        "question_template": "Como está sua paz interior hoje, [name]?",
+        "options": [
+          { "label": "Muita paz", "theme": "Tranquilidade", "verse_reference": "João 14:27", "verse_text": "Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá. Não se turbe o vosso coração, nem se atemorize." },
+          { "label": "Pouca paz", "theme": "Consolo", "verse_reference": "Salmo 29:11", "verse_text": "O Senhor dará força ao seu povo; o Senhor abençoará o seu povo com paz." },
+          { "label": "Sem paz", "theme": "Esperança", "verse_reference": "Isaías 26:3", "verse_text": "Tu conservarás em paz aquele cuja mente está firme em ti; porque ele confia em ti." }
+        ]
+      },
+      {
+        "id": 9,
+        "question_template": "Oi [name], você está conseguindo perdoar alguém hoje?",
+        "options": [
+          { "label": "Sim", "theme": "Perdão", "verse_reference": "Colossenses 3:13", "verse_text": "Suportando-vos uns aos outros, e perdoando-vos uns aos outros, se algum tiver queixa contra outro; assim como Cristo vos perdoou, assim fazei vós também." },
+          { "label": "Não", "theme": "Reflexão", "verse_reference": "Mateus 6:14", "verse_text": "Porque, se perdoardes aos homens as suas ofensas, também vosso Pai celestial vos perdoará a vós." },
+          { "label": "Estou tentando", "theme": "Esforço", "verse_reference": "Efésios 4:32", "verse_text": "Antes sede uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo." }
+        ]
+      },
+      {
+        "id": 10,
+        "question_template": "[name], como você lida com preocupações hoje?",
+        "options": [
+          { "label": "Confio em Deus", "theme": "Entrega", "verse_reference": "1 Pedro 5:7", "verse_text": "Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós." },
+          { "label": "Me preocupo bastante", "theme": "Consolo", "verse_reference": "Filipenses 4:6", "verse_text": "Não estejais inquietos por coisa alguma; antes as vossas petições sejam em tudo conhecidas diante de Deus pela oração e súplica, com ação de graças." },
+          { "label": "Tento equilibrar", "theme": "Sabedoria", "verse_reference": "Provérbios 3:5", "verse_text": "Confia no Senhor de todo o teu coração, e não te estribes no teu próprio entendimento." }
+        ]
+      },
+      {
+        "id": 11,
+        "question_template": "Oi [name], como está sua confiança em Deus hoje?",
+        "options": [
+          { "label": "Muito confiante", "theme": "Fé", "verse_reference": "Hebreus 13:5-6", "verse_text": "Seja a vossa vida sem avareza. Contentai-vos com as coisas que tendes; porque ele disse: Não te deixarei, nem te desampararei." },
+          { "label": "Regular", "theme": "Força", "verse_reference": "Salmo 27:1", "verse_text": "O Senhor é a minha luz e a minha salvação; a quem temerei? O Senhor é a força da minha vida; de quem me recearei?" },
+          { "label": "Pouco confiante", "theme": "Consolo", "verse_reference": "Isaías 41:13", "verse_text": "Porque eu, o Senhor teu Deus, te tomo pela tua mão direita; e te digo: Não temas, que eu te ajudo." }
+        ]
+      },
+      {
+        "id": 12,
+        "question_template": "[name], como está sua paciência hoje?",
+        "options": [
+          { "label": "Muita paciência", "theme": "Perseverança", "verse_reference": "Romanos 12:12", "verse_text": "Alegrai-vos na esperança, sede pacientes na tribulação, perseverai na oração." },
+          { "label": "Normal", "theme": "Equilíbrio", "verse_reference": "Tiago 5:8", "verse_text": "Sede vós também pacientes, fortalecei os vossos corações; porque já a vinda do Senhor está próxima." },
+          { "label": "Pouca paciência", "theme": "Autocontrole", "verse_reference": "Gálatas 5:22-23", "verse_text": "Mas o fruto do Espírito é: amor, gozo, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança." }
+        ]
+      },
+      {
+        "id": 13,
+        "question_template": "Oi [name], você está conseguindo perdoar a si mesmo hoje?",
+        "options": [
+          { "label": "Sim", "theme": "Perdão", "verse_reference": "Salmo 103:12", "verse_text": "Quanto está longe o oriente do ocidente, assim afasta de nós as nossas transgressões." },
+          { "label": "Ainda não", "theme": "Reflexão", "verse_reference": "1 João 1:9", "verse_text": "Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar os pecados, e nos purificar de toda a injustiça." },
+          { "label": "Tentando", "theme": "Esforço", "verse_reference": "Efésios 4:32", "verse_text": "Antes sede uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo." }
+        ]
+      },
+      {
+        "id": 14,
+        "question_template": "[name], qual sentimento domina seu dia?",
+        "options": [
+          { "label": "Gratidão", "theme": "Agradecimento", "verse_reference": "1 Tessalonicenses 5:18", "verse_text": "Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco." },
+          { "label": "Preocupação", "theme": "Entrega", "verse_reference": "Filipenses 4:6", "verse_text": "Não estejais inquietos por coisa alguma; antes as vossas petições sejam em tudo conhecidas diante de Deus pela oração e súplica, com ação de graças." },
+          { "label": "Alegria", "theme": "Felicidade", "verse_reference": "Salmo 118:24", "verse_text": "Este é o dia que o Senhor fez; regozijemo-nos e alegremo-nos nele." }
+        ]
+      },
+      {
+        "id": 15,
+        "question_template": "Oi [name], como está sua sensação de propósito hoje?",
+        "options": [
+          { "label": "Clara", "theme": "Direção", "verse_reference": "Provérbios 3:6", "verse_text": "Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas." },
+          { "label": "Um pouco confusa", "theme": "Reflexão", "verse_reference": "Jeremias 29:11", "verse_text": "Porque eu sei os pensamentos que tenho a vosso respeito, diz o Senhor; pensamentos de paz, e não de mal, para vos dar o fim que esperais." },
+          { "label": "Indefinida", "theme": "Confiança", "verse_reference": "Salmo 32:8", "verse_text": "Instruir-te-ei, e ensinar-te-ei o caminho que deves seguir; guiar-te-ei com os meus olhos." }
+        ]
+      },
+      {
+        "id": 16,
+        "question_template": "[name], como está sua energia para ajudar os outros hoje?",
+        "options": [
+          { "label": "Muita energia", "theme": "Serviço", "verse_reference": "Gálatas 6:9", "verse_text": "E não nos cansemos de fazer bem, porque a seu tempo ceifaremos, se não houvermos desfalecido." },
+          { "label": "Média", "theme": "Equilíbrio", "verse_reference": "Filipenses 2:4", "verse_text": "Não atente cada um para o que é propriamente seu, mas cada qual também para o que é dos outros." },
+          { "label": "Pouca energia", "theme": "Inspiração", "verse_reference": "Colossenses 3:23", "verse_text": "E tudo quanto fizerdes, fazei-o de todo o coração, como ao Senhor, e não aos homens." }
+        ]
+      },
+      {
+        "id": 17,
+        "question_template": "Oi [name], você sente paz em seus pensamentos hoje?",
+        "options": [
+          { "label": "Sim", "theme": "Tranquilidade", "verse_reference": "Isaías 26:3", "verse_text": "Tu conservarás em paz aquele cuja mente está firme em ti; porque ele confia em ti." },
+          { "label": "Alguma paz", "theme": "Consolo", "verse_reference": "Filipenses 4:7", "verse_text": "E a paz de Deus, que excede todo o entendimento, guardará os vossos corações e os vossos sentimentos em Cristo Jesus." },
+          { "label": "Não", "theme": "Confiança", "verse_reference": "Salmo 46:10", "verse_text": "Aquietai-vos, e sabei que eu sou Deus." }
+        ]
+      },
+      {
+        "id": 18,
+        "question_template": "[name], você se sente mais grato ou ansioso hoje?",
+        "options": [
+          { "label": "Grato", "theme": "Gratidão", "verse_reference": "Salmo 107:1", "verse_text": "Louvai ao Senhor, porque ele é bom, porque a sua misericórdia dura para sempre." },
+          { "label": "Ansioso", "theme": "Entrega", "verse_reference": "Mateus 6:34", "verse_text": "Não vos inquieteis, pois, pelo dia de amanhã, porque o dia de amanhã cuidará de si mesmo." },
+          { "label": "Ambos", "theme": "Equilíbrio", "verse_reference": "Filipenses 4:6-7", "verse_text": "Não estejais inquietos por coisa alguma; antes as vossas petições sejam em tudo conhecidas diante de Deus pela oração e súplica, com ação de graças." }
+        ]
+      },
+      {
+        "id": 19,
+        "question_template": "Oi [name], como está sua confiança no futuro?",
+        "options": [
+          { "label": "Muita confiança", "theme": "Esperança", "verse_reference": "Jeremias 29:11", "verse_text": "Porque eu sei os pensamentos que tenho a vosso respeito, diz o Senhor; pensamentos de paz, e não de mal, para vos dar o fim que esperais." },
+          { "label": "Média", "theme": "Reflexão", "verse_reference": "Salmo 27:14", "verse_text": "Espera no Senhor, anima-te, e ele fortalecerá o teu coração; espera, pois, no Senhor." },
+          { "label": "Pouca confiança", "theme": "Força", "verse_reference": "Isaías 41:10", "verse_text": "Não temas, porque eu sou contigo; não te assombres, porque eu sou teu Deus; eu te fortaleço, e te ajudo, e te sustento com a destra da minha justiça." }
+        ]
+      },
+      {
+        "id": 20,
+        "question_template": "[name], você está se sentindo espiritualmente renovado hoje?",
+        "options": [
+          { "label": "Sim", "theme": "Renovação", "verse_reference": "Isaías 40:31", "verse_text": "Mas os que esperam no Senhor renovarão as suas forças; subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão." },
+          { "label": "Um pouco", "theme": "Força", "verse_reference": "2 Coríntios 4:16", "verse_text": "Por isso não desfalecemos; mas, ainda que o nosso homem exterior se corrompa, o interior, contudo, se renova de dia em dia." },
+          { "label": "Não", "theme": "Motivação", "verse_reference": "Salmo 51:10", "verse_text": "Cria em mim, ó Deus, um coração puro, e renova em mim um espírito reto." }
+        ]
+      },
+      {
+        "id": 21,
+        "question_template": "Oi [name], como você avalia sua paciência com os outros hoje?",
+        "options": [
+          { "label": "Muita paciência", "theme": "Perseverança", "verse_reference": "Romanos 12:12", "verse_text": "Alegrai-vos na esperança, sede pacientes na tribulação, perseverai na oração." },
+          { "label": "Razoável", "theme": "Equilíbrio", "verse_reference": "Tiago 5:8", "verse_text": "Sede vós também pacientes, fortalecei os vossos corações; porque já a vinda do Senhor está próxima." },
+          { "label": "Pouca paciência", "theme": "Autocontrole", "verse_reference": "Gálatas 5:22-23", "verse_text": "Mas o fruto do Espírito é: amor, gozo, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança." }
+        ]
+      },
+      {
+        "id": 22,
+        "question_template": "[name], você está conseguindo perdoar alguém que te magoou recentemente?",
+        "options": [
+          { "label": "Sim, totalmente", "theme": "Perdão", "verse_reference": "Efésios 4:32", "verse_text": "Antes sede uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo." },
+          { "label": "Ainda não", "theme": "Reflexão", "verse_reference": "Mateus 6:14", "verse_text": "Porque, se perdoardes aos homens as suas ofensas, também vosso Pai celestial vos perdoará a vós." },
+          { "label": "Tentando", "theme": "Esforço", "verse_reference": "Colossenses 3:13", "verse_text": "Suportando-vos uns aos outros, e perdoando-vos uns aos outros, se algum tiver queixa contra outro; assim como Cristo vos perdoou, assim fazei vós também." }
+        ]
+      },
+      {
+        "id": 23,
+        "question_template": "Oi [name], como está sua fé em momentos de desafio hoje?",
+        "options": [
+          { "label": "Forte", "theme": "Confiança", "verse_reference": "Salmo 27:1", "verse_text": "O Senhor é a minha luz e a minha salvação; a quem temerei? O Senhor é a força da minha vida; de quem me recearei?" },
+          { "label": "Regular", "theme": "Esperança", "verse_reference": "Hebreus 11:1", "verse_text": "Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não veem." },
+          { "label": "Fraca", "theme": "Força", "verse_reference": "Isaías 40:29", "verse_text": "Dá força ao cansado, e multiplica as forças ao que não tem nenhum vigor." }
+        ]
+      },
+      {
+        "id": 24,
+        "question_template": "[name], você sente que seu coração está em paz hoje?",
+        "options": [
+          { "label": "Sim, totalmente", "theme": "Tranquilidade", "verse_reference": "Isaías 26:3", "verse_text": "Tu conservarás em paz aquele cuja mente está firme em ti; porque ele confia em ti." },
+          { "label": "Um pouco", "theme": "Consolo", "verse_reference": "Filipenses 4:7", "verse_text": "E a paz de Deus, que excede todo o entendimento, guardará os vossos corações e os vossos sentimentos em Cristo Jesus." },
+          { "label": "Não", "theme": "Confiança", "verse_reference": "Salmo 46:10", "verse_text": "Aquietai-vos, e sabei que eu sou Deus." }
+        ]
+      },
+      {
+        "id": 25,
+        "question_template": "Oi [name], como está sua motivação para servir os outros hoje?",
+        "options": [
+          { "label": "Muito motivado", "theme": "Serviço", "verse_reference": "Gálatas 6:9", "verse_text": "E não nos cansemos de fazer bem, porque a seu tempo ceifaremos, se não houvermos desfalecido." },
+          { "label": "Razoavelmente motivado", "theme": "Equilíbrio", "verse_reference": "Filipenses 2:4", "verse_text": "Não atente cada um para o que é propriamente seu, mas cada qual também para o que é dos outros." },
+          { "label": "Pouco motivado", "theme": "Inspiração", "verse_reference": "Colossenses 3:23", "verse_text": "E tudo quanto fizerdes, fazei-o de todo o coração, como ao Senhor, e não aos homens." }
+        ]
+      },
+      {
+        "id": 26,
+        "question_template": "[name], você está se sentindo espiritualmente fortalecido hoje?",
+        "options": [
+          { "label": "Sim", "theme": "Força", "verse_reference": "Efésios 6:10", "verse_text": "No demais, irmãos meus, fortalecei-vos no Senhor e na força do seu poder." },
+          { "label": "Um pouco", "theme": "Renovação", "verse_reference": "Isaías 40:31", "verse_text": "Mas os que esperam no Senhor renovarão as suas forças; subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão." },
+          { "label": "Não", "theme": "Motivação", "verse_reference": "2 Coríntios 4:16", "verse_text": "Por isso não desfalecemos; mas, ainda que o nosso homem exterior se corrompa, o interior, contudo, se renova de dia em dia." }
+        ]
+      },
+      {
+        "id": 27,
+        "question_template": "[name], você se sente mais próximo de Deus hoje?",
+        "options": [
+          { "label": "Sim, muito próximo", "theme": "Conexão", "verse_reference": "Tiago 4:8", "verse_text": "Chegai-vos a Deus, e ele se chegará a vós." },
+          { "label": "Um pouco", "theme": "Reflexão", "verse_reference": "Salmo 73:28", "verse_text": "Mas para mim, bom é aproximar-me de Deus; pus a minha confiança no Senhor Deus." },
+          { "label": "Não", "theme": "Motivação", "verse_reference": "Hebreus 10:22", "verse_text": "Cheguemo-nos com verdadeiro coração, em inteira certeza de fé." }
+        ]
+      },
+      {
+        "id": 28,
+        "question_template": "Oi [name], como está sua energia para enfrentar desafios hoje?",
+        "options": [
+          { "label": "Alta", "theme": "Força", "verse_reference": "Filipenses 4:13", "verse_text": "Posso todas as coisas naquele que me fortalece." },
+          { "label": "Média", "theme": "Equilíbrio", "verse_reference": "2 Coríntios 12:9", "verse_text": "E disse-me: A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza." },
+          { "label": "Baixa", "theme": "Confiança", "verse_reference": "Salmo 28:7", "verse_text": "O Senhor é a minha força e o meu escudo; nele confiou o meu coração, e fui socorrido." }
+        ]
+      },
+      {
+        "id": 29,
+        "question_template": "[name], como está sua disposição para refletir sobre a Palavra hoje?",
+        "options": [
+          { "label": "Muito disposto", "theme": "Devoção", "verse_reference": "Salmo 119:105", "verse_text": "Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho." },
+          { "label": "Razoavelmente disposto", "theme": "Motivação", "verse_reference": "Josué 1:8", "verse_text": "Não cesses de falar deste Livro da Lei; mas medita nele dia e noite." },
+          { "label": "Pouco disposto", "theme": "Inspiração", "verse_reference": "2 Timóteo 3:16", "verse_text": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça." }
+        ]
+      },
+      {
+        "id": 30,
+        "question_template": "Oi [name], você sente que Deus está guiando seus passos hoje?",
+        "options": [
+          { "label": "Sim, claramente", "theme": "Direção", "verse_reference": "Provérbios 3:6", "verse_text": "Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas." },
+          { "label": "Um pouco", "theme": "Reflexão", "verse_reference": "Salmo 32:8", "verse_text": "Instruir-te-ei, e ensinar-te-ei o caminho que deves seguir; guiar-te-ei com os meus olhos." },
+          { "label": "Não tenho certeza", "theme": "Confiança", "verse_reference": "Isaías 58:11", "verse_text": "E o Senhor te guiará continuamente, e fartará a tua alma em lugares áridos." }
+        ]
+      }
+    ]
+  },
+  "spiritual_quiz": {
+    "title": "Quiz de Conexão Espiritual",
+    "description": "Perguntas sobre a vida espiritual e conexão com Deus",
+    "frequency_per_week": 4,
+    "quizzes": [
+      {
+        "id": 1,
+        "question_template": "Hoje você sente que está mais perto ou mais longe de Deus, [name]?",
+        "options": [
+          { "label": "Mais perto", "theme": "Conexão", "verse_reference": "Tiago 4:8", "verse_text": "Chegai-vos a Deus, e ele se chegará a vós." },
+          { "label": "Mais longe", "theme": "Reaproximação", "verse_reference": "Lucas 15:20", "verse_text": "E, levantando-se, foi para seu pai; e, quando ainda estava longe, viu-o seu pai, e se moveu de íntima compaixão." },
+          { "label": "Normal", "theme": "Constância", "verse_reference": "Hebreus 10:22", "verse_text": "Cheguemo-nos com verdadeiro coração, em inteira certeza de fé." }
+        ]
+      },
+      {
+        "id": 2,
+        "question_template": "Escolha uma palavra que define seu dia, [name]:",
+        "options": [
+          { "label": "Paz", "theme": "Tranquilidade", "verse_reference": "João 14:27", "verse_text": "Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá." },
+          { "label": "Luta", "theme": "Força", "verse_reference": "Filipenses 4:13", "verse_text": "Posso todas as coisas naquele que me fortalece." },
+          { "label": "Força", "theme": "Energia", "verse_reference": "Isaías 40:31", "verse_text": "Mas os que esperam no Senhor renovarão as suas forças." },
+          { "label": "Dúvida", "theme": "Confiança", "verse_reference": "Provérbios 3:5", "verse_text": "Confia no Senhor de todo o teu coração, e não te estribes no teu próprio entendimento." }
+        ]
+      },
+      {
+        "id": 3,
+        "question_template": "Como está sua vida de oração, [name]?",
+        "options": [
+          { "label": "Forte", "theme": "Fortalecimento", "verse_reference": "Efésios 6:18", "verse_text": "Orando em todo tempo com toda oração e súplica no Espírito." },
+          { "label": "Média", "theme": "Motivação", "verse_reference": "Colossenses 4:2", "verse_text": "Perseverai em oração, velando nela com ação de graças." },
+          { "label": "Fraca", "theme": "Inspiração", "verse_reference": "Lucas 18:1", "verse_text": "E contou-lhes também uma parábola sobre o dever de orar sempre e nunca desfalecer." }
+        ]
+      },
+      {
+        "id": 4,
+        "question_template": "[name], você sente que Deus está ouvindo suas orações?",
+        "options": [
+          { "label": "Sim, sempre", "theme": "Confiança", "verse_reference": "1 João 5:14", "verse_text": "E esta é a confiança que temos nele, que, se pedirmos alguma coisa, segundo a sua vontade, ele nos ouve." },
+          { "label": "Às vezes", "theme": "Paciência", "verse_reference": "Salmo 40:1", "verse_text": "Esperei com paciência no Senhor, e ele se inclinou para mim, e ouviu o meu clamor." },
+          { "label": "Tenho dúvidas", "theme": "Fé", "verse_reference": "Marcos 11:24", "verse_text": "Por isso vos digo que tudo o que pedirdes, orando, crede que o recebereis, e tê-lo-eis." }
+        ]
+      },
+      {
+        "id": 5,
+        "question_template": "Oi [name], como está sua fé hoje?",
+        "options": [
+          { "label": "Muito forte", "theme": "Fé", "verse_reference": "Hebreus 11:1", "verse_text": "Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não veem." },
+          { "label": "Estável", "theme": "Constância", "verse_reference": "1 Coríntios 15:58", "verse_text": "Portanto, meus amados irmãos, sede firmes e constantes, sempre abundantes na obra do Senhor." },
+          { "label": "Precisando crescer", "theme": "Crescimento", "verse_reference": "Romanos 10:17", "verse_text": "De sorte que a fé é pelo ouvir, e o ouvir pela palavra de Deus." }
+        ]
+      }
+    ]
+  }
+}

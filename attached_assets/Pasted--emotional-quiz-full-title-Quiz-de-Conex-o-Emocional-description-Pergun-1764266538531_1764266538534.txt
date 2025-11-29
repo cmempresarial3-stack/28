@@ -1,0 +1,466 @@
+{
+  "emotional_quiz_full": {
+    "title": "Quiz de Conexão Emocional",
+    "description": "Perguntas enviadas via notificação para entender o estado emocional e espiritual do usuário e direcionar a devocionais/versículos temáticos",
+    "frequency_per_week": 3,
+    "quizzes": [
+      {
+        "id": 1,
+        "question_template": "Oi [name], como você está se sentindo hoje?",
+        "options": [
+          { "label": "Alegre", "theme": "Alegria", "verse_reference": "Salmo 16:11" },
+          { "label": "Triste", "theme": "Consolo", "verse_reference": "Salmo 34:18" },
+          { "label": "Na luta", "theme": "Força", "verse_reference": "Filipenses 4:13" },
+          { "label": "Gratidão", "theme": "Gratidão", "verse_reference": "1 Tessalonicenses 5:18" },
+          { "label": "Esperançoso", "theme": "Esperança", "verse_reference": "Jeremias 29:11" }
+        ]
+      },
+      {
+        "id": 2,
+        "question_template": "[name], como está sua vida de oração?",
+        "options": [
+          { "label": "Forte", "theme": "Fortalecimento", "verse_reference": "Efésios 6:18" },
+          { "label": "Fraca", "theme": "Inspiração", "verse_reference": "Lucas 18:1" },
+          { "label": "Na média", "theme": "Motivação", "verse_reference": "Colossenses 4:2" }
+        ]
+      },
+      {
+        "id": 3,
+        "question_template": "Como você descreveria seu dia hoje, [name]?",
+        "options": [
+          { "label": "Difícil", "theme": "Força", "verse_reference": "Isaías 41:10" },
+          { "label": "Bom", "theme": "Gratidão", "verse_reference": "Salmo 118:24" },
+          { "label": "Normal", "theme": "Paz", "verse_reference": "João 14:27" }
+        ]
+      },
+      {
+        "id": 4,
+        "question_template": "Oi [name], como está seu relacionamento com Deus hoje?",
+        "options": [
+          { "label": "Intenso", "theme": "Fé", "verse_reference": "Tiago 4:8" },
+          { "label": "Distante", "theme": "Reaproximação", "verse_reference": "Lucas 15:20" },
+          { "label": "Regular", "theme": "Constância", "verse_reference": "1 Coríntios 15:58" }
+        ]
+      },
+      {
+        "id": 5,
+        "question_template": "Como você está lidando com seus desafios, [name]?",
+        "options": [
+          { "label": "Com fé", "theme": "Confiança", "verse_reference": "Provérbios 3:5-6" },
+          { "label": "Com medo", "theme": "Coragem", "verse_reference": "2 Timóteo 1:7" },
+          { "label": "Com paciência", "theme": "Resiliência", "verse_reference": "Romanos 12:12" }
+        ]
+      },
+      {
+        "id": 6,
+        "question_template": "Oi [name], como está sua motivação hoje?",
+        "options": [
+          { "label": "Alta", "theme": "Energia", "verse_reference": "Filipenses 3:14" },
+          { "label": "Média", "theme": "Equilíbrio", "verse_reference": "Eclesiastes 3:1" },
+          { "label": "Baixa", "theme": "Força", "verse_reference": "Isaías 40:31" }
+        ]
+      },
+      {
+        "id": 7,
+        "question_template": "[name], como está sua vida espiritual?",
+        "options": [
+          { "label": "Firme", "theme": "Fé", "verse_reference": "Hebreus 11:1" },
+          { "label": "Oscilante", "theme": "Confiança", "verse_reference": "Salmo 46:1" },
+          { "label": "Precisa melhorar", "theme": "Renovação", "verse_reference": "Romanos 12:2" }
+        ]
+      },
+      {
+        "id": 8,
+        "question_template": "Como está sua paz interior hoje, [name]?",
+        "options": [
+          { "label": "Muita paz", "theme": "Tranquilidade", "verse_reference": "João 14:27" },
+          { "label": "Pouca paz", "theme": "Consolo", "verse_reference": "Salmo 29:11" },
+          { "label": "Sem paz", "theme": "Esperança", "verse_reference": "Isaías 26:3" }
+        ]
+      },
+      {
+        "id": 9,
+        "question_template": "Oi [name], você está conseguindo perdoar alguém hoje?",
+        "options": [
+          { "label": "Sim", "theme": "Perdão", "verse_reference": "Colossenses 3:13" },
+          { "label": "Não", "theme": "Reflexão", "verse_reference": "Mateus 6:14" },
+          { "label": "Estou tentando", "theme": "Esforço", "verse_reference": "Efésios 4:32" }
+        ]
+      },
+      {
+        "id": 10,
+        "question_template": "[name], como você lida com preocupações hoje?",
+        "options": [
+          { "label": "Confio em Deus", "theme": "Entrega", "verse_reference": "1 Pedro 5:7" },
+          { "label": "Me preocupo bastante", "theme": "Consolo", "verse_reference": "Filipenses 4:6" },
+          { "label": "Tento equilibrar", "theme": "Sabedoria", "verse_reference": "Provérbios 3:5" }
+        ]
+      }
+      [
+  {
+    "id": 11,
+    "question_template": "Oi [name], como está sua confiança em Deus hoje?",
+    "options": [
+      { "label": "Muito confiante", "theme": "Fé", "verse_reference": "Hebreus 13:5-6" },
+      { "label": "Regular", "theme": "Força", "verse_reference": "Salmo 27:1" },
+      { "label": "Pouco confiante", "theme": "Consolo", "verse_reference": "Isaías 41:13" }
+    ]
+  },
+  {
+    "id": 12,
+    "question_template": "[name], como está sua paciência hoje?",
+    "options": [
+      { "label": "Muita paciência", "theme": "Perseverança", "verse_reference": "Romanos 12:12" },
+      { "label": "Normal", "theme": "Equilíbrio", "verse_reference": "Tiago 5:8" },
+      { "label": "Pouca paciência", "theme": "Autocontrole", "verse_reference": "Gálatas 5:22-23" }
+    ]
+  },
+  {
+    "id": 13,
+    "question_template": "Oi [name], você está conseguindo perdoar a si mesmo hoje?",
+    "options": [
+      { "label": "Sim", "theme": "Perdão", "verse_reference": "Salmo 103:12" },
+      { "label": "Ainda não", "theme": "Reflexão", "verse_reference": "1 João 1:9" },
+      { "label": "Tentando", "theme": "Esforço", "verse_reference": "Efésios 4:32" }
+    ]
+  },
+  {
+    "id": 14,
+    "question_template": "[name], qual sentimento domina seu dia?",
+    "options": [
+      { "label": "Gratidão", "theme": "Agradecimento", "verse_reference": "1 Tessalonicenses 5:18" },
+      { "label": "Preocupação", "theme": "Entrega", "verse_reference": "Filipenses 4:6" },
+      { "label": "Alegria", "theme": "Felicidade", "verse_reference": "Salmo 118:24" }
+    ]
+  },
+  {
+    "id": 15,
+    "question_template": "Oi [name], como está sua sensação de propósito hoje?",
+    "options": [
+      { "label": "Clara", "theme": "Direção", "verse_reference": "Provérbios 3:6" },
+      { "label": "Um pouco confusa", "theme": "Reflexão", "verse_reference": "Jeremias 29:11" },
+      { "label": "Indefinida", "theme": "Confiança", "verse_reference": "Salmo 32:8" }
+    ]
+  },
+  {
+    "id": 16,
+    "question_template": "[name], como está sua energia para ajudar os outros hoje?",
+    "options": [
+      { "label": "Muita energia", "theme": "Serviço", "verse_reference": "Gálatas 6:9" },
+      { "label": "Média", "theme": "Equilíbrio", "verse_reference": "Filipenses 2:4" },
+      { "label": "Pouca energia", "theme": "Inspiração", "verse_reference": "Colossenses 3:23" }
+    ]
+  },
+  {
+    "id": 17,
+    "question_template": "Oi [name], você sente paz em seus pensamentos hoje?",
+    "options": [
+      { "label": "Sim", "theme": "Tranquilidade", "verse_reference": "Isaías 26:3" },
+      { "label": "Alguma paz", "theme": "Consolo", "verse_reference": "Filipenses 4:7" },
+      { "label": "Não", "theme": "Confiança", "verse_reference": "Salmo 46:10" }
+    ]
+  },
+  {
+    "id": 18,
+    "question_template": "[name], você se sente mais grato ou ansioso hoje?",
+    "options": [
+      { "label": "Grato", "theme": "Gratidão", "verse_reference": "Salmo 107:1" },
+      { "label": "Ansioso", "theme": "Entrega", "verse_reference": "Mateus 6:34" },
+      { "label": "Ambos", "theme": "Equilíbrio", "verse_reference": "Filipenses 4:6-7" }
+    ]
+  },
+  {
+    "id": 19,
+    "question_template": "Oi [name], como está sua confiança no futuro?",
+    "options": [
+      { "label": "Muita confiança", "theme": "Esperança", "verse_reference": "Jeremias 29:11" },
+      { "label": "Média", "theme": "Reflexão", "verse_reference": "Salmo 27:14" },
+      { "label": "Pouca confiança", "theme": "Força", "verse_reference": "Isaías 41:10" }
+    ]
+  },
+  {
+    "id": 20,
+    "question_template": "[name], você está se sentindo espiritualmente renovado hoje?",
+    "options": [
+      { "label": "Sim", "theme": "Renovação", "verse_reference": "Isaías 40:31" },
+      { "label": "Um pouco", "theme": "Força", "verse_reference": "2 Coríntios 4:16" },
+      { "label": "Não", "theme": "Motivação", "verse_reference": "Salmo 51:10" }
+    ]
+  }
+]
+[
+  {
+    "id": 21,
+    "question_template": "Oi [name], como você avalia sua paciência com os outros hoje?",
+    "options": [
+      { "label": "Muita paciência", "theme": "Perseverança", "verse_reference": "Romanos 12:12" },
+      { "label": "Razoável", "theme": "Equilíbrio", "verse_reference": "Tiago 5:8" },
+      { "label": "Pouca paciência", "theme": "Autocontrole", "verse_reference": "Gálatas 5:22-23" }
+    ]
+  },
+  {
+    "id": 22,
+    "question_template": "[name], você está conseguindo perdoar alguém que te magoou recentemente?",
+    "options": [
+      { "label": "Sim, totalmente", "theme": "Perdão", "verse_reference": "Efésios 4:32" },
+      { "label": "Ainda não", "theme": "Reflexão", "verse_reference": "Mateus 6:14" },
+      { "label": "Tentando", "theme": "Esforço", "verse_reference": "Colossenses 3:13" }
+    ]
+  },
+  {
+    "id": 23,
+    "question_template": "Oi [name], como está sua fé em momentos de desafio hoje?",
+    "options": [
+      { "label": "Forte", "theme": "Confiança", "verse_reference": "Salmo 27:1" },
+      { "label": "Regular", "theme": "Esperança", "verse_reference": "Hebreus 11:1" },
+      { "label": "Fraca", "theme": "Força", "verse_reference": "Isaías 40:29" }
+    ]
+  },
+  {
+    "id": 24,
+    "question_template": "[name], você sente que seu coração está em paz hoje?",
+    "options": [
+      { "label": "Sim, totalmente", "theme": "Tranquilidade", "verse_reference": "Isaías 26:3" },
+      { "label": "Um pouco", "theme": "Consolo", "verse_reference": "Filipenses 4:7" },
+      { "label": "Não", "theme": "Confiança", "verse_reference": "Salmo 46:10" }
+    ]
+  },
+  {
+    "id": 25,
+    "question_template": "Oi [name], como está sua motivação para servir os outros hoje?",
+    "options": [
+      { "label": "Muito motivado", "theme": "Serviço", "verse_reference": "Gálatas 6:9" },
+      { "label": "Razoavelmente motivado", "theme": "Equilíbrio", "verse_reference": "Filipenses 2:4" },
+      { "label": "Pouco motivado", "theme": "Inspiração", "verse_reference": "Colossenses 3:23" }
+    ]
+  },
+  {
+    "id": 26,
+    "question_template": "[name], você está se sentindo espiritualmente fortalecido hoje?",
+    "options": [
+      { "label": "Sim", "theme": "Força", "verse_reference": "Efésios 6:10" },
+      { "label": "Um pouco", "theme": "Renovação", "verse_reference": "Isaías 40:31" },
+      { "label": "Não", "theme": "Motivação", "verse_reference": "2 Coríntios 4:16" }
+    ]
+  },
+  {
+    "id": 27,
+    "question_template": "Oi [name], você se sente mais grato ou ansioso hoje?",
+    "options": [
+      { "label": "Grato", "theme": "Gratidão", "verse_reference": "Salmo 107:1" },
+      { "label": "Ansioso", "theme": "Entrega", "verse_reference": "Mateus 6:34" },
+      { "label": "Ambos", "theme": "Equilíbrio", "verse_reference": "Filipenses 4:6-7" }
+    ]
+  },
+  {
+    "id": 28,
+    "question_template": "[name], você se sente mais próximo de Deus hoje?",
+    "options": [
+      { "label": "Sim, muito próximo", "theme": "Conexão", "verse_reference": "Tiago 4:8" },
+      { "label": "Um pouco", "theme": "Reflexão", "verse_reference": "Salmo 73:28" },
+      { "label": "Não", "theme": "Motivação", "verse_reference": "Hebreus 10:22" }
+    ]
+  },
+  {
+    "id": 29,
+    "question_template": "Oi [name], como está sua energia para enfrentar desafios hoje?",
+    "options": [
+      { "label": "Alta", "theme": "Força", "verse_reference": "Filipenses 4:13" },
+      { "label": "Média", "theme": "Equilíbrio", "verse_reference": "2 Coríntios 12:9" },
+      { "label": "Baixa", "theme": "Confiança", "verse_reference": "Salmo 28:7" }
+    ]
+  },
+  {
+    "id": 30,
+    "question_template": "[name], como está sua disposição para refletir sobre a Palavra hoje?",
+    "options": [
+      { "label": "Muito disposto", "theme": "Estudo", "verse_reference": "Josué 1:8" },
+      { "label": "Razoavelmente", "theme": "Reflexão", "verse_reference": "Salmo 1:2-3" },
+      { "label": "Pouco disposto", "theme": "Motivação", "verse_reference": "Provérbios 4:20-22" }
+    ]
+  }
+]
+[
+  {
+    "id": 31,
+    "question_template": "Oi [name], você se sente mais alegre ou preocupado hoje?",
+    "options": [
+      { "label": "Alegre", "theme": "Alegria", "verse_reference": "Salmo 118:24" },
+      { "label": "Preocupado", "theme": "Confiança", "verse_reference": "Filipenses 4:6" },
+      { "label": "Ambos", "theme": "Equilíbrio", "verse_reference": "Provérbios 3:5-6" }
+    ]
+  },
+  {
+    "id": 32,
+    "question_template": "[name], sua fé está mais forte ou fraca ultimamente?",
+    "options": [
+      { "label": "Mais forte", "theme": "Confiança", "verse_reference": "Hebreus 11:1" },
+      { "label": "Na média", "theme": "Persistência", "verse_reference": "Tiago 1:3-4" },
+      { "label": "Fraca", "theme": "Motivação", "verse_reference": "Isaías 40:29-31" }
+    ]
+  },
+  {
+    "id": 33,
+    "question_template": "Oi [name], você está conseguindo manter sua paciência hoje?",
+    "options": [
+      { "label": "Sim", "theme": "Paciência", "verse_reference": "Gálatas 5:22" },
+      { "label": "Mais ou menos", "theme": "Esforço", "verse_reference": "Romanos 12:12" },
+      { "label": "Não", "theme": "Reflexão", "verse_reference": "Tiago 1:19" }
+    ]
+  },
+  {
+    "id": 34,
+    "question_template": "[name], você sente que está se dedicando à oração adequadamente?",
+    "options": [
+      { "label": "Sim, bastante", "theme": "Fidelidade", "verse_reference": "1 Tessalonicenses 5:17" },
+      { "label": "Às vezes", "theme": "Constância", "verse_reference": "Colossenses 4:2" },
+      { "label": "Pouco", "theme": "Motivação", "verse_reference": "Filipenses 4:6" }
+    ]
+  },
+  {
+    "id": 35,
+    "question_template": "Oi [name], como está sua disposição para ajudar os outros hoje?",
+    "options": [
+      { "label": "Muito disposto", "theme": "Serviço", "verse_reference": "Gálatas 6:9" },
+      { "label": "Razoavelmente", "theme": "Atenção", "verse_reference": "Filipenses 2:4" },
+      { "label": "Pouco", "theme": "Reflexão", "verse_reference": "Colossenses 3:23" }
+    ]
+  },
+  {
+    "id": 36,
+    "question_template": "[name], você sente que está praticando a gratidão hoje?",
+    "options": [
+      { "label": "Sim, totalmente", "theme": "Gratidão", "verse_reference": "Salmo 107:1" },
+      { "label": "Um pouco", "theme": "Reflexão", "verse_reference": "1 Tessalonicenses 5:18" },
+      { "label": "Não", "theme": "Motivação", "verse_reference": "Filipenses 4:6" }
+    ]
+  },
+  {
+    "id": 37,
+    "question_template": "Oi [name], como está sua serenidade interior hoje?",
+    "options": [
+      { "label": "Muito sereno", "theme": "Paz", "verse_reference": "Isaías 26:3" },
+      { "label": "Razoavelmente sereno", "theme": "Consolo", "verse_reference": "Filipenses 4:7" },
+      { "label": "Pouco sereno", "theme": "Entrega", "verse_reference": "Salmo 46:10" }
+    ]
+  },
+  {
+    "id": 38,
+    "question_template": "[name], você sente que sua confiança em Deus está aumentando?",
+    "options": [
+      { "label": "Sim, muito", "theme": "Fé", "verse_reference": "Salmo 37:5" },
+      { "label": "Moderada", "theme": "Persistência", "verse_reference": "Provérbios 3:5-6" },
+      { "label": "Pouco", "theme": "Motivação", "verse_reference": "Isaías 41:10" }
+    ]
+  },
+  {
+    "id": 39,
+    "question_template": "Oi [name], como está seu ânimo para enfrentar desafios hoje?",
+    "options": [
+      { "label": "Muito animado", "theme": "Força", "verse_reference": "Filipenses 4:13" },
+      { "label": "Mais ou menos", "theme": "Persistência", "verse_reference": "2 Coríntios 12:9" },
+      { "label": "Pouco animado", "theme": "Coragem", "verse_reference": "Josué 1:9" }
+    ]
+  },
+  {
+    "id": 40,
+    "question_template": "[name], você se sente inspirado para refletir sobre a Palavra hoje?",
+    "options": [
+      { "label": "Sim, totalmente", "theme": "Estudo", "verse_reference": "Josué 1:8" },
+      { "label": "Um pouco", "theme": "Reflexão", "verse_reference": "Salmo 1:2-3" },
+      { "label": "Não muito", "theme": "Motivação", "verse_reference": "Provérbios 4:20-22" }
+    ]
+  }
+]
+[
+  {
+    "id": 41,
+    "question_template": "Oi [name], você sente que está se conectando bem com Deus hoje?",
+    "options": [
+      { "label": "Sim, muito", "theme": "Conexão", "verse_reference": "Tiago 4:8" },
+      { "label": "Razoavelmente", "theme": "Persistência", "verse_reference": "Jeremias 29:13" },
+      { "label": "Pouco", "theme": "Motivação", "verse_reference": "Isaías 55:6" }
+    ]
+  },
+  {
+    "id": 42,
+    "question_template": "[name], como você avalia sua vida de oração hoje?",
+    "options": [
+      { "label": "Forte", "theme": "Fé", "verse_reference": "1 Tessalonicenses 5:17" },
+      { "label": "Na média", "theme": "Constância", "verse_reference": "Colossenses 4:2" },
+      { "label": "Fraca", "theme": "Reflexão", "verse_reference": "Filipenses 4:6" }
+    ]
+  },
+  {
+    "id": 43,
+    "question_template": "Oi [name], você sente que sua paz interior está em equilíbrio hoje?",
+    "options": [
+      { "label": "Sim, totalmente", "theme": "Paz", "verse_reference": "João 14:27" },
+      { "label": "Mais ou menos", "theme": "Consolo", "verse_reference": "Salmo 29:11" },
+      { "label": "Não muito", "theme": "Entrega", "verse_reference": "Filipenses 4:7" }
+    ]
+  },
+  {
+    "id": 44,
+    "question_template": "[name], você está conseguindo perdoar alguém que te magoou?",
+    "options": [
+      { "label": "Sim", "theme": "Perdão", "verse_reference": "Efésios 4:32" },
+      { "label": "Tentando", "theme": "Esforço", "verse_reference": "Mateus 6:14-15" },
+      { "label": "Não", "theme": "Reflexão", "verse_reference": "Colossenses 3:13" }
+    ]
+  },
+  {
+    "id": 45,
+    "question_template": "Oi [name], você está se sentindo motivado para servir aos outros hoje?",
+    "options": [
+      { "label": "Sim, totalmente", "theme": "Serviço", "verse_reference": "Gálatas 5:13" },
+      { "label": "Um pouco", "theme": "Atenção", "verse_reference": "Filipenses 2:4" },
+      { "label": "Não muito", "theme": "Reflexão", "verse_reference": "Colossenses 3:23" }
+    ]
+  },
+  {
+    "id": 46,
+    "question_template": "[name], como está sua confiança para enfrentar desafios espirituais?",
+    "options": [
+      { "label": "Muito confiante", "theme": "Força", "verse_reference": "Josué 1:9" },
+      { "label": "Moderada", "theme": "Coragem", "verse_reference": "2 Coríntios 12:9" },
+      { "label": "Pouco confiante", "theme": "Reflexão", "verse_reference": "Salmo 27:1" }
+    ]
+  },
+  {
+    "id": 47,
+    "question_template": "Oi [name], como você avalia sua gratidão hoje?",
+    "options": [
+      { "label": "Muito grato", "theme": "Gratidão", "verse_reference": "1 Tessalonicenses 5:18" },
+      { "label": "Razoavelmente", "theme": "Reflexão", "verse_reference": "Salmo 107:1" },
+      { "label": "Pouco grato", "theme": "Motivação", "verse_reference": "Filipenses 4:6" }
+    ]
+  },
+  {
+    "id": 48,
+    "question_template": "[name], você está conseguindo manter pensamentos positivos hoje?",
+    "options": [
+      { "label": "Sim", "theme": "Positividade", "verse_reference": "Filipenses 4:8" },
+      { "label": "Mais ou menos", "theme": "Esforço", "verse_reference": "Romanos 12:2" },
+      { "label": "Não muito", "theme": "Reflexão", "verse_reference": "Provérbios 4:23" }
+    ]
+  },
+  {
+    "id": 49,
+    "question_template": "Oi [name], você sente que sua fé está sendo fortalecida?",
+    "options": [
+      { "label": "Sim, muito", "theme": "Fé", "verse_reference": "Hebreus 11:6" },
+      { "label": "Moderada", "theme": "Persistência", "verse_reference": "Tiago 1:3-4" },
+      { "label": "Pouco", "theme": "Motivação", "verse_reference": "Isaías 40:31" }
+    ]
+  },
+  {
+    "id": 50,
+    "question_template": "[name], como você avalia seu comprometimento com a leitura da Palavra?",
+    "options": [
+      { "label": "Muito comprometido", "theme": "Estudo", "verse_reference": "Josué 1:8" },
+      { "label": "Moderadamente", "theme": "Constância", "verse_reference": "Salmo 1:2-3" },
+      { "label": "Pouco comprometido", "theme": "Reflexão", "verse_reference": "Provérbios 4:20-22" }
+    ]
+  }
+]

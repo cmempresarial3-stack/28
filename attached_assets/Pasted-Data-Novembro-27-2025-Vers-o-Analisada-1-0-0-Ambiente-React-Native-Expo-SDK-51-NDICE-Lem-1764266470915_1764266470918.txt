@@ -1,0 +1,332 @@
+Data: Novembro 27, 2025
+Versão Analisada: 1.0.0
+Ambiente: React Native + Expo SDK 51
+
+📋 ÍNDICE
+
+Lembretes / Notificações Agendadas
+
+Quiz via Notificação (Emocional + Conexão Espiritual)
+
+Mensagens Automáticas / Verso do Dia
+
+Resumo de Funcionamento
+
+Bugs, Erros Detectados e Correções Necessárias
+
+Conclusão e Recomendações
+
+1. LEMBRETES / NOTIFICAÇÕES AGENDADAS
+1.1 Arquivos Responsáveis
+Arquivo	Caminho	Função
+NotificationContext.tsx	contexts/NotificationContext.tsx	Provider global de notificações
+alarms.tsx	app/alarms.tsx	Tela de configuração e agendamento de alarmes
+settings.tsx	app/(tabs)/settings.tsx	Toggle de ativar/desativar notificações
+calendar.tsx	app/(tabs)/calendar.tsx	Notificações para eventos do calendário
+1.2 Tipos de Notificações
+
+O sistema será reorganizado em três categorias principais com IDs únicos e persistência em AsyncStorage:
+
+Notificações Motivacionais Diárias:
+
+Horário fixo: 07:00 da manhã
+
+Mensagens motivacionais personalizadas com o nome do usuário
+
+Exemplo: “Bom dia, [nome]! Que o Senhor te fortaleça hoje.”
+
+Lembretes Espirituais:
+
+Horário fixo: 17:00 da tarde
+
+Mensagens como “Lembrete do dia: Leia sua Bíblia hoje, [nome].”
+
+Frequência: alternando entre lembretes de oração e leitura bíblica a cada dia
+
+Quiz via Notificação (Emocional + Conexão Espiritual):
+
+Horário fixo: 11:00
+
+Quiz emocional → 3 vezes por semana (dias alternados, ex: seg, qua, sex)
+
+Quiz espiritual → 4 vezes por semana (dias alternados, ex: ter, qui, sáb, dom)
+
+Cada notificação abre uma tela de pergunta no app e, após resposta, abre outra tela com devocional ou verso temático
+
+1.3 Persistência e IDs
+
+Cada notificação terá ID único.
+
+IDs serão salvos individualmente no AsyncStorage, permitindo cancelar apenas notificações específicas.
+
+Ao desativar uma notificação, não será cancelado todo o sistema, apenas a notificação selecionada.
+
+2. QUIZ VIA NOTIFICAÇÃO (EMOCIONAL + CONEXÃO ESPIRITUAL)
+2.1 Funcionamento
+
+O quiz não é visível no app, apenas enviado por notificação.
+
+Ao tocar na notificação:
+
+Abre tela do app com a pergunta e opções de resposta
+
+Usuário seleciona uma opção
+
+Abre outra tela com devocional ou verso correspondente à resposta
+
+Experiência íntima e espontânea, sem histórico salvo.
+
+2.2 Tipos de Quiz
+A) Quiz Emocional
+
+Pergunta padrão:
+
+“Oi [nome], como você está se sentindo hoje?”
+
+“Nos diga, [nome], como está seu coração agora?”
+
+Respostas possíveis:
+
+Alegre
+
+Triste
+
+Na luta
+
+Gratidão
+
+Esperançoso
+
+Ansioso
+
+Confuso
+
+Cansado
+
+Cada resposta abre versículo ou devocional temático relacionado ao sentimento.
+
+B) Quiz de Conexão Espiritual
+
+Perguntas rápidas, exemplos:
+
+“Hoje você sente que está mais perto ou mais longe de Deus, [nome]?”
+
+“Escolha uma palavra que define seu dia: Paz, Luta, Força, Dúvida.”
+
+“Como está sua vida de oração: Forte, Média ou Fraca?”
+
+Cada resposta abre devocional temático específico dentro do app.
+
+2.3 Fluxo de Interação
+1. Notificação chega no celular às 11:00
+   ↓
+2. Usuário toca na notificação
+   ↓
+3. Abre tela no app com pergunta + opções
+   ↓
+4. Usuário seleciona resposta
+   ↓
+5. Abre tela seguinte com devocional ou verso correspondente
+
+2.4 Configuração Técnica
+
+IDs únicos salvos em AsyncStorage.
+
+Trigger programado para dias alternados, conforme tipo de quiz.
+
+Mensagens personalizadas com o nome do usuário.
+
+Integração com banco de devocionais e versos (data/quiz-devotionals.json).
+
+Compatível com Expo SDK 51, funciona em background e app fechado.
+
+3. MENSAGENS AUTOMÁTICAS / VERSO DO DIA
+
+Mensagens motivacionais enviadas 07:00 da manhã
+
+Lembretes espirituais enviados 17:00 da tarde
+
+Frequência: uma mensagem por dia alternando lembretes e motivação
+
+Mensagens personalizadas com nome do usuário:
+
+“A paz do Senhor, [nome]! Já fez sua oração hoje?”
+
+“Boa tarde, [nome], não esqueça de meditar na Palavra.”
+
+“Boa noite, [nome]! O verso de hoje é: [versículo].”
+
+Verso do dia sincronizado entre home e devocional, calculado pelo dia do ano (determinístico).
+
+4. RESUMO DE FUNCIONAMENTO
+Funcionalidade	Horário	Frequência	Observações
+Mensagens motivacionais	07:00	Diária	Nome do usuário incluído
+Lembretes espirituais	17:00	Diária alternando	Oração ou leitura bíblica
+Quiz emocional	11:00	3x/semana	Abre pergunta → resposta → devocional
+Quiz espiritual	11:00	4x/semana	Abre pergunta → resposta → devocional
+Verso do dia	Conforme data	Diária	Mesma base para home/devocional
+Persistência IDs	AsyncStorage	Contínua	Cancelamento individual possível
+Notificações	Expo Notifications	Contínua	Funciona em background
+5. BUGS, ERROS DETECTADOS E CORREÇÕES NECESSÁRIAS
+
+Cancelamento de notificações em cascata
+
+Atualmente: Notifications.cancelAllScheduledNotificationsAsync() cancela todas as notificações
+
+Correção: usar IDs únicos salvos no AsyncStorage para cancelar apenas a notificação selecionada
+
+Sem persistência de IDs
+
+Problema: não é possível desativar notificações individualmente
+
+Correção: armazenar ID de cada notificação (preset, lembrete, quiz)
+
+Quiz não implementado
+
+Problema: funcionalidades de quiz inexistentes
+
+Correção: criar app/quiz.tsx e data/quiz-questions.json para gerenciar perguntas, respostas e devocionais
+
+Mensagens motivacionais podem se repetir
+
+Correção: implementar rotação sem repetição imediata
+
+Listener de clique na notificação ausente
+
+Correção: adicionar addNotificationResponseReceivedListener para abrir a tela correta no app
+
+Erros LSP detectados em alarms.tsx
+
+Revisar tipos de dados e AsyncStorage
+
+6. CONCLUSÃO E RECOMENDAÇÕES
+Funcionalidades Funcionais
+
+✅ Notificações diárias e semanais
+
+✅ Alarmes preset (manhã/noite)
+
+✅ Alarmes personalizados por dia da semana
+
+✅ Mensagens motivacionais e lembretes com nome do usuário
+
+✅ Verso do dia sincronizado entre home e devocional
+
+✅ Funcionamento em background
+
+Funcionalidades Não Implementadas / A Fazer
+
+❌ Quiz interativo (emocional + espiritual)
+
+❌ Persistência de IDs para notificações individuais
+
+❌ Listener de clique para navegação correta
+
+❌ Rotação inteligente de mensagens motivacionais
+
+Recomendações
+
+Implementar quiz unificado no app com perguntas + respostas + devocionais vinculados
+
+Corrigir cancelamento de notificações para respeitar IDs individuais
+
+Garantir persistência de dados e AsyncStorage atualizado
+
+Agendar notificações motivacionais às 07:00 e lembretes às 17:00, alternando mensagens
+
+Configurar quiz às 11:00 nos dias alternados conforme plano.                       Tema Padrão
+
+Problema atual:
+
+Ao instalar o app, inicia no modo escuro
+
+Na aba de configurações, tema automático aparece ativado e o modo escuro está ativo
+
+Correção desejada:
+
+Tema automático deve continuar ativado por padrão
+
+Porém, ao iniciar o app o tema aplicado será o padrão claro e vibrante (fundo branco, elementos azuis, cores já definidas)
+
+Usuário poderá alternar para modo escuro manualmente, mas o default inicial é claro
+
+Implementação sugerida:
+
+No ThemeProvider ou contexto de tema:
+
+Definir valor inicial: automaticTheme = true
+
+Mas aplicar currentTheme = light no primeiro carregamento
+
+Salvar escolha do usuário apenas se alterar manualmente
+
+// pseudo-código
+const [automaticTheme, setAutomaticTheme] = useState(true);
+const [theme, setTheme] = useState<'light' | 'dark'>('light'); // default claro
+
+useEffect(() => {
+  if (automaticTheme) {
+    setTheme('light'); // sempre inicia com tema claro
+  }
+}, []);
+
+2. Tela Inicial (Splash / Logo)
+
+Problema atual:
+
+Ao abrir o app, aparece imagem com fundo roxo e nome centralizado
+
+Correção desejada:
+
+Remover fundo roxo
+
+Aparecer apenas a logo
+
+Logo abaixo: nome do app e frase motivacional “Você não está sozinho”
+
+Em seguida, abrir automaticamente a aba de colocar o nome do usuário
+
+Fluxo de Entrada Alterado:
+
+Abrir app
+
+Mostrar tela inicial com:
+
+Logo centralizada
+
+Nome do app abaixo
+
+Frase “Você não está sozinho”
+
+Tela de entrada de nome do usuário
+
+Após colocar o nome, abrir o app normalmente (home + devocional)
+
+Todas as notificações e mensagens (motivacionais, lembretes, quiz) funcionam conforme o que já definimos
+
+Implementação sugerida:
+
+Substituir SplashScreen ou componente inicial pelo novo layout
+
+Remover qualquer fundo roxo ou animação antiga
+
+Garantir que navigation.navigate('UserNameInput') seja chamado logo após renderizar a tela inicial
+
+// pseudo-código
+<SplashScreen>
+  <Logo />
+  <AppName />
+  <Subtitle text="Você não está sozinho" />
+</SplashScreen>
+
+useEffect(() => {
+  // Navega para entrada de nome após renderizar logo
+  navigation.replace('UserNameInput');
+}, []);
+
+✅ Resumo das Alterações Adicionais
+Item	Alteração
+Tema	Tema automático ativado por padrão, mas inicia no claro, fundo branco e azul
+Tela Inicial	Remover fundo roxo, manter apenas logo + nome do app + frase
+Entrada de Nome	Aparece imediatamente após splash, fluxo único antes de acessar o app
+Integração	Não altera nada do sistema de notificações, quiz, devocional ou mensagens já planejadas
